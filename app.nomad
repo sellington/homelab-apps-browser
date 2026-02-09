@@ -16,7 +16,7 @@ job "browser" {
       driver = "docker"
 
       config {
-        image = "browserless/chrome@sha256:c6321df7e37587259bb2c5a334f5d6579dde0f4372e7ad4a13aadb066b493f92"
+        image = "browserless/chrome@sha256:57d19e414d9fe4ae9d2ab12ba768c97f38d51246c5b31af55a009205c136012f"
         ports = ["cdp"]
       }
 
